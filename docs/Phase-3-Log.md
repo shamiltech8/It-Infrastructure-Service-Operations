@@ -259,3 +259,60 @@ Interview assessment: Pending.
 - Verification: Authorized access restored while unauthorized access remained restricted.
 - GLPI status: Solved, as confirmed by the lab operator.
 - Classification: Controlled incident simulation.
+
+## Lesson 3 — Windows Application Management
+
+### Problem 1 — Incorrect application directory path
+
+- Symptom: PowerShell returned PathNotFound.
+- Root cause: Missing space in Program Files (x86).
+- Resolution: Corrected the directory path.
+- Status: Resolved.
+
+### Problem 2 — Incorrect PowerShell command syntax
+
+- Symptom: CommandNotFoundException.
+- Root cause: Entered -Get-ChildItem instead of Get-ChildItem.
+- Resolution: Removed the unnecessary leading hyphen.
+- Status: Resolved.
+
+### Problem 3 — Incorrect WinGet command spelling
+
+- Symptom: CommandNotFoundException.
+- Root cause: Entered wingwt upgrade instead of winget upgrade.
+- Resolution: Corrected the command spelling.
+- Status: Resolved.
+
+### Problem 4 — Missing screenshot evidence
+
+- Symptom: Screenshot 46 was missing during the final audit.
+- Root cause: Not confirmed.
+- Resolution: Repeated the packaged application inventory
+  command and captured the missing screenshot.
+- Verification: All nine expected screenshot files present.
+- Status: Resolved.
+
+### Problem 5 — Unexpected Git working tree changes
+
+- Symptom: Screenshots 29 and 35 were modified,
+  and screenshot 40 was deleted.
+- Root cause: Not confirmed.
+- Resolution: Restored the three files using git restore.
+- Verification: Git status showed only new Lesson 3 screenshots.
+- Status: Resolved.
+
+### Workplace Incident — GLPI Ticket 16
+
+- Title: Notepad++ application will not open.
+- Classification: Controlled lab simulation.
+- Root cause: Intentionally misconfigured shortcut target.
+- Resolution: Corrected the shortcut target and working directory.
+- Ticket status: Closed, operator-confirmed.
+- Evidence: 50-application-troubleshooting-incident.png.
+
+### Lesson 3 Status
+
+- Practical activities: Completed as reported.
+- Screenshot availability: Verified (9/9).
+- Detailed documentation: Phase-3-Lesson-3.md.
+- Interview assessment: Pending.

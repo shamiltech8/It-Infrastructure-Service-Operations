@@ -22,6 +22,8 @@ A hands-on IT infrastructure and service operations project simulating a busines
 - Docker and Docker Compose
 - Linux — Ubuntu WSL2
 - NTFS and SMB
+- Windows Package Manager (WinGet)
+- Windows Installer (MSI)
 - Git and GitHub
 
 ### Planned and Ongoing Technologies
@@ -138,7 +140,24 @@ SMB testing was performed using the same Windows host.
 
 ### Lesson 3 — Windows Application Management
 
-Status: In Progress
+Status: Practical Completed
+
+- Inspected Windows application installation environments.
+- Practised WinGet and registry-based software inventory.
+- Inspected AppX and MSIX application packages.
+- Generated a CSV software inventory report.
+- Installed Notepad++ using WinGet.
+- Verified installer integrity and executable digital signature.
+- Inspected available software updates.
+- Practised application repair and removal workflows.
+- Investigated application events using Event Viewer.
+- Inspected Windows Reliability Monitor.
+- Diagnosed and corrected a simulated application shortcut failure.
+- Documented the incident in GLPI.
+
+Application repair and removal activities were operator-confirmed.
+Silent installation and actual software upgrades were studied conceptually.
+
 
 ### Remaining Lessons
 
@@ -155,6 +174,7 @@ Status: In Progress
 | INC-0022 | Printer and Print Spooler troubleshooting | Solved |
 | INC-0023 | Windows authentication failure | Solved in lab |
 | INC-0024 | Departmental shared folder access denied | Solved in lab |
+| GLPI #16 | Application launch failure caused by incorrect shortcut | Closed in lab |
 
 ## Repository Structure
 
@@ -172,6 +192,7 @@ Status: In Progress
 - [Phase 2 — Implementation Log](docs/Phase-2-Log.md)
 - [Phase 3 — Implementation Log](docs/Phase-3-Log.md)
 - [Phase 3 — NTFS and SMB Implementation](docs/Phase-3-Lesson-2.md)
+- [Phase 3 — Windows Application Management](docs/Phase-3-Lesson-3.md)
 - [Practical Screenshots](screenshots/phase1/)
 
 ## Scope and Limitations
